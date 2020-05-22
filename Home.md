@@ -1,5 +1,5 @@
 Welcome to the AIND-VUI-Capstone wiki!
-### Data Processing
+### Data Preparation and Preprocessing
 ```diff
 diff --git a/flac_to_wav.sh b/flac_to_wav.sh
 index 85c213b..0ef6338 100755
@@ -19,6 +19,7 @@ apt-get install ffmpeg
 ```
 ### For Jupyter-Notebook
 ```
-pip install h5py librosa opencv-python python-speech-features seaborn soundfile
-apt-get install libsndfile1
+
+pip install -r requirements.txt  // pip install h5py librosa opencv-python python-speech-features seaborn soundfile
+apt-get install -y libsndfile1
 ```
